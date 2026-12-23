@@ -19,7 +19,14 @@
   <a href="https://bazoocraft.com"><img src="images/bazoocraft-editor.jpg" width="49%" alt="Bazoocraft level editor with its tile palette"></a>
 
 - **[web-review](https://github.com/jsellam/web-review)** (TypeScript): review the code your AI agent just wrote in a local pull request page. The agent reads your comments and acts on them.
+
+  <a href="https://github.com/jsellam/web-review"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jsellam/web-review/master/docs/screenshots/review-dark.png"><img src="https://raw.githubusercontent.com/jsellam/web-review/master/docs/screenshots/review-light.png" width="45%" alt="web-review: summary and diff of a local pull request"></picture></a>
+  <a href="https://github.com/jsellam/web-review"><img src="https://raw.githubusercontent.com/jsellam/web-review/master/docs/screenshots/annotation-thread.png" width="52%" alt="web-review: an agent comment anchored to a changed line"></a>
+
 - **[forgeron-mcp](https://github.com/jsellam/forgeron-mcp)** (Rust): a local MCP server that lets AI agents model, paint and export low-poly 3D game assets.
+
+  <a href="https://github.com/jsellam/forgeron-mcp"><img src="https://raw.githubusercontent.com/jsellam/forgeron-mcp/main/docs/images/bee.png" width="49%" alt="forgeron-mcp: a low-poly armored bee with crystal wings, seen from four angles"></a>
+  <a href="https://github.com/jsellam/forgeron-mcp"><img src="https://raw.githubusercontent.com/jsellam/forgeron-mcp/main/docs/images/flower.png" width="49%" alt="forgeron-mcp: a low-poly pot of flowers, seen from four angles"></a>
 
 ## Open source contributions
 
