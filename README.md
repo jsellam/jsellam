@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Jérémie 👋
 
-<!--
-**jsellam/jsellam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend tech lead: React Native, React, TypeScript, GraphQL.**
+20+ years building web, mobile and game experiences for brands such as Dior, L'Oréal, Chanel and Samsung.
 
-Here are some ideas to get you started:
+📍 Haifa, Israel · **Open to work** (on-site, hybrid or remote) · [LinkedIn](https://www.linkedin.com/in/jeremie-sellam-43646985/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+
+- **Fresh**: led development of a consumer app for a French fresh-food retail chain, with 200,000+ downloads and a 4.8/5 average rating.
+- **Mobile foundation at Metyis**: designed the React Native stack used as the standard base for client projects, and set up its CI/CD from scratch.
+- **Army Truck Driver**: solo Android game, 1.3M downloads in 6 weeks. It led me to co-found a studio that shipped 11 mobile games.
+
+## What I'm building
+
+- **[web-review](https://github.com/jsellam/web-review)** (TypeScript): review the code your AI agent just wrote in a local pull request page. The agent reads your comments and acts on them.
+- **[forgeron-mcp](https://github.com/jsellam/forgeron-mcp)** (Rust): a local MCP server that lets AI agents model, paint and export low-poly 3D game assets.
+
+## Open source contributions
+
+- **NativeWind**: fixed [an undefined stylesheet in the build output](https://github.com/nativewind/nativewind/pull/187) and [a Tailwind IntelliSense crash](https://github.com/nativewind/nativewind/pull/146)
+- **NextAuth.js**: [support for already initialized Firebase apps](https://github.com/nextauthjs/next-auth/pull/6230) in the Firebase adapter
+
+## Tech
+
+- **Mobile and web:** React Native, React, TypeScript, Apollo Client / GraphQL, Redux Toolkit
+- **Creative:** Three.js, PixiJS, Babylon.js, WebGL
+- **Tooling:** Node.js, Bitrise, GitHub Actions
