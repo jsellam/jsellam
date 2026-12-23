@@ -26,7 +26,7 @@
 - **[forgeron-mcp](https://github.com/jsellam/forgeron-mcp)** (Rust): a local MCP server that lets AI agents model, paint and export low-poly 3D game assets.
 
   <a href="https://github.com/jsellam/forgeron-mcp"><img src="https://raw.githubusercontent.com/jsellam/forgeron-mcp/main/docs/images/bee.png" width="49%" alt="forgeron-mcp: a low-poly armored bee with crystal wings, seen from four angles"></a>
-  <a href="https://github.com/jsellam/forgeron-mcp"><img src="https://raw.githubusercontent.com/jsellam/forgeron-mcp/main/docs/images/flower.png" width="49%" alt="forgeron-mcp: a low-poly pot of flowers, seen from four angles"></a>
+  <a href="https://github.com/jsellam/forgeron-mcp"><img src="https://raw.githubusercontent.com/jsellam/forgeron-mcp/main/docs/images/kart.png" width="49%" alt="forgeron-mcp: a cartoon grumpy old man driving a blue go-kart, seen from four angles"></a>
 
 ## Open source contributions
 
