@@ -1,9 +1,9 @@
 # Hi, I'm Jérémie 👋
 
-**Frontend tech lead: React Native, React, TypeScript, GraphQL.**
-20+ years building web, mobile and game experiences for brands such as Dior, L'Oréal, Chanel and Samsung.
+**Full-stack tech lead: TypeScript, React, React Native, Next.js, Node.js.**
+20+ years shipping web and mobile products, from first commit to production. I like small teams, ownership and products people use every day.
 
-📍 Haifa, Israel · **Open to work** (on-site, hybrid or remote) · [LinkedIn](https://www.linkedin.com/in/jeremie-sellam-43646985/)
+📍 Haifa, Israel · **Open to work**: startups in Israel, especially fintech (on-site, hybrid or remote) · [LinkedIn](https://www.linkedin.com/in/jeremie-sellam-43646985/)
 
 ## Highlights
 
@@ -13,7 +13,7 @@
 
 ## What I'm building
 
-- **[Bazoocraft](https://bazoocraft.com)** (Phaser, Hono + JSX, Prisma): a free pixel art platformer with a built-in level editor, playable in the browser. Players build levels, share them and compete for the best time. Designed and developed solo.
+- **[Bazoocraft](https://bazoocraft.com)** (Phaser, Hono + JSX, Prisma): a free pixel art platformer with a built-in level editor, playable in the browser. Players build levels, share them and compete for the best time. Built solo across the stack: game client, server-rendered site, database, Google sign-in and leaderboards.
 
   <a href="https://bazoocraft.com"><img src="images/bazoocraft-game.jpg" width="49%" alt="Bazoocraft gameplay: a castle level with saws, spikes and diamonds"></a>
   <a href="https://bazoocraft.com"><img src="images/bazoocraft-editor.jpg" width="49%" alt="Bazoocraft level editor with its tile palette"></a>
@@ -28,6 +28,7 @@
 
 ## Tech
 
-- **Mobile and web:** React Native, React, TypeScript, Apollo Client / GraphQL, Redux Toolkit
-- **Creative:** Phaser, Three.js, PixiJS, Babylon.js, WebGL
-- **Tooling:** Node.js, Hono, Prisma, Bitrise, GitHub Actions
+- **Front end and mobile:** TypeScript, React, Next.js, React Native, Redux Toolkit, Apollo Client / GraphQL
+- **Back end:** Node.js, Hono, Prisma
+- **Tooling:** GitHub Actions, Bitrise
+- **Games and 3D:** Phaser, Three.js, PixiJS, Babylon.js, WebGL
