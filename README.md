@@ -13,6 +13,11 @@
 
 ## What I'm building
 
+- **[Bazoocraft](https://bazoocraft.com)** (Phaser, Hono + JSX, Prisma): a free pixel art platformer with a built-in level editor, playable in the browser. Players build levels, share them and compete for the best time. Designed and developed solo.
+
+  <a href="https://bazoocraft.com"><img src="images/bazoocraft-game.jpg" width="49%" alt="Bazoocraft gameplay: a castle level with saws, spikes and diamonds"></a>
+  <a href="https://bazoocraft.com"><img src="images/bazoocraft-editor.jpg" width="49%" alt="Bazoocraft level editor with its tile palette"></a>
+
 - **[web-review](https://github.com/jsellam/web-review)** (TypeScript): review the code your AI agent just wrote in a local pull request page. The agent reads your comments and acts on them.
 - **[forgeron-mcp](https://github.com/jsellam/forgeron-mcp)** (Rust): a local MCP server that lets AI agents model, paint and export low-poly 3D game assets.
 
@@ -24,5 +29,5 @@
 ## Tech
 
 - **Mobile and web:** React Native, React, TypeScript, Apollo Client / GraphQL, Redux Toolkit
-- **Creative:** Three.js, PixiJS, Babylon.js, WebGL
-- **Tooling:** Node.js, Bitrise, GitHub Actions
+- **Creative:** Phaser, Three.js, PixiJS, Babylon.js, WebGL
+- **Tooling:** Node.js, Hono, Prisma, Bitrise, GitHub Actions
